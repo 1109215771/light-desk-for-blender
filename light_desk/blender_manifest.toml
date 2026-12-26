@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "light_desk"
+version = "1.8.4"
+name = "Light Desk"
+tagline = "Group, mix and aim lights through a local viewport"
+maintainer = "Light Desk"
+type = "add-on"
+tags = ["Lighting", "3D View"]
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
